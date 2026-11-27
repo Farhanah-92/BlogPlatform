@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Blog Platform</h1>
+<a href="login.html">Back to Login</a>
+    <h2>Create Blog</h2>
+
+    <input type="text" id="title" placeholder="Blog Title">
+
+    <textarea id="content" placeholder="Write your blog"></textarea>
+
+    <input type="text" id="author" placeholder="Author">
+
+    <button onclick="createBlog()">Create Blog</button>
+
+    <hr>
+
+    <h2>Edit Blog</h2>
+
+    <input type="hidden" id="editId">
+
+    <input type="text" id="editTitle" placeholder="Edit Blog Title">
+
+    <textarea id="editContent" placeholder="Edit Blog Content"></textarea>
+
+    <input type="text" id="editAuthor" placeholder="Edit Author">
+
+    <button onclick="updateBlog()">Update Blog</button>
+
+<hr>
+
+    <h2>All Blogs</h2>
+
+    <div id="blogs"></div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
